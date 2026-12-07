@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAHRAN | DEV</title>
+<meta name="description" content="Mohamed Mahran – web developer building digital experiences that make businesses grow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#home">MAHRAN<b>.DEV</b></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#home" data-i18n="nav_home">Home</a>
+    <a href="#skills" data-i18n="nav_skills">Skills</a>
+    <a href="#work" data-i18n="nav_work">Work</a>
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <button id="theme" class="lang theme" type="button" aria-label="Toggle light / dark mode">
+    <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+  </button>
+  <button id="lang" class="lang" type="button" aria-label="Switch language">عربي</button>
+  <button id="burger" class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+</header>
+
+<main>
+<!-- 1. HOME -->
+<section id="home" class="hero">
+  <div class="hero-in">
+    <div class="copy">
+      <p class="hi" data-i18n="hi">Hi, I’m Mohamed Mahran</p>
+      <h1 data-i18n="h1">I build digital experiences that make businesses grow.</h1>
+      <p class="lead" data-i18n="intro">A web developer who designs and builds fast, responsive and beautiful websites, turning ideas into a real digital presence.</p>
+      <div class="cta">
+        <a class="btn main" href="#work" data-i18n="cta1">Explore My Work</a>
+        <a class="btn" href="#contact" data-i18n="cta2">Contact Me</a>
+      </div>
+    </div>
+    <div class="char"><img src="assets/hero-character.webp" alt="Mohamed Mahran, web developer with a laptop" width="900" height="1200"></div>
+  </div>
+</section>
+
+<!-- 2. SKILLS -->
+<section id="skills" class="sec alt">
+  <h2 data-i18n="sk_t">My Technical Skills</h2>
+  <p class="sub" data-i18n="sk_s">The tools and technologies I use every day to build professional websites.</p>
+  <div class="grid sg">
+    <!-- Edit the --w value (0-100%) to change a skill level -->
+    <article class="card sk rv"><span class="ic" dir="ltr">&lt;/&gt;</span><h3>HTML</h3><div class="bar"><i style="--w:99%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">{ }</span><h3>CSS</h3><div class="bar"><i style="--w:99%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">JS</span><h3>JavaScript</h3><div class="bar"><i style="--w:90%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">⇄</span><h3 data-i18n="sk_resp">Responsive Design</h3><div class="bar"><i style="--w:90%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">Git</span><h3>Git</h3><div class="bar"><i style="--w:90%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">GH</span><h3>GitHub</h3><div class="bar"><i style="--w:85%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">UX</span><h3 data-i18n="sk_ux">UI/UX</h3><div class="bar"><i style="--w:85%"></i></div></article>
+  </div>
+</section>
+
+<!-- 3. WORK -->
+<section id="work" class="sec">
+  <h2 data-i18n="wk_t">Selected Work</h2>
+  <p class="sub" data-i18n="wk_s">A collection of projects I’ve built. Replace these placeholders with your real projects.</p>
+  <div class="grid wg">
+    <!-- Add your screenshot at assets/project-1.jpg (etc.), the placeholder disappears automatically. -->
+    <article class="card work rv">
+      <div class="shot"><span class="ph">assets/project-1.jpg</span><img src="STORE.png" alt="" onerror="this.remove()">
+        <div class="ov"><a href="https://almaredalahmr.vercel.app/" target="_blank" rel="noopener" data-i18n="demo">Live Demo</a></div></div>
+      <div class="info"><h3 data-i18n="p1n">Project One</h3><p data-i18n="p1d">Short description: what problem it solves and what your role was.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+    </article>
+    <article class="card work rv">
+      <div class="shot"><span class="ph">assets/project-2.jpg</span><img src="MENU3.png" alt="" onerror="this.remove()">
+        <div class="ov"><a href="https://private-burger.vercel.app/" target="_blank" rel="noopener" data-i18n="demo">Live Demo</a></div></div>
+      <div class="info"><h3 data-i18n="p2n">Project Two</h3><p data-i18n="p2d">Short description: what problem it solves and what your role was.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div></div>
+    </article>
+    <article class="card work rv">
+      <div class="shot"><span class="ph">assets/project-3.jpg</span><img src="PRO2.png" alt="" onerror="this.remove()">
+        <div class="ov"><a href="#" target="_blank" rel="noopener" data-i18n="demo">Live Demo</a></div></div>
+      <div class="info"><h3 data-i18n="p3n">Project Three</h3><p data-i18n="p3d">Short description: what problem it solves and what your role was.</p>
+        <div class="tags"><span>JavaScript</span><span>Git</span><span>UI/UX</span></div></div>
+    </article>
+  </div>
+</section>
+
+<!-- 4. ABOUT -->
+<section id="about" class="sec alt">
+  <div class="about">
+    <div class="pf rv"><img src="assets/hero-character.webp" alt="Mohamed Mahran" loading="lazy"></div>
+    <div class="rv">
+      <h2 data-i18n="ab_t">About Me</h2>
+      <p class="role">Mohamed Mahran · <span data-i18n="ab_role">Web Developer</span></p>
+      <p data-i18n="ab_p1">I’m Mohamed Mahran, a web developer passionate about technology and building digital products. I love turning a simple idea into a website that is fast and leaves a strong impression.</p>
+      <p data-i18n="ab_p2">I believe a great website combines smart design with clean code. I start by understanding the goal, then build a creative solution that puts the user first.</p>
+      <div class="hl"><span data-i18n="hl1">Clean code</span><span data-i18n="hl2">Responsive design</span><span data-i18n="hl3">Creative thinking</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CONTACT -->
+<section id="contact" class="sec">
+  <div class="ct">
+    <div class="rv">
+      <h2 data-i18n="ct_t">Let’s build something great together.</h2>
+      <p class="sub" data-i18n="ct_p">Have an idea or a project in mind? Send me a message and I’ll get back to you soon.</p>
+    </div>
+    <div class="links rv">
+      <!-- Edit: phone number (country code, no +), email, and social URLs -->
+      <a class="lk wa" href="https://wa.me/201205408478" target="_blank" rel="noopener"><span class="ic" dir="ltr">WA</span><span><b data-i18n="ct_wa">WhatsApp</b><small data-i18n="ct_wa_s">Fastest way to reach me</small></span></a>
+      <div class="soc"><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </div>
+  <p class="foot">© 2026 Mohamed Mahran</p>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
