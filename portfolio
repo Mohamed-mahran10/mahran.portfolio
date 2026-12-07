@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAHRAN | DEV</title>
+<meta name="description" content="Mohamed Mahran – web developer building digital experiences that make businesses grow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#home">MAHRAN<b>.DEV</b></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#home" data-i18n="nav_home">Home</a>
+    <a href="#skills" data-i18n="nav_skills">Skills</a>
+    <a href="#work" data-i18n="nav_work">Work</a>
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <button id="theme" class="lang theme" type="button" aria-label="Toggle light / dark mode">
+    <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+  </button>
+  <button id="lang" class="lang" type="button" aria-label="Switch language">عربي</button>
+  <button id="burger" class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+</header>
+
+<main>
+<!-- 1. HOME -->
+<section id="home" class="hero">
+  <div class="hero-in">
+    <div class="copy">
+      <p class="hi" data-i18n="hi">Hi, I’m Mohamed Mahran</p>
+      <h1 data-i18n="h1">I build digital experiences that make businesses grow.</h1>
+      <p class="lead" data-i18n="intro">A web developer who designs and builds fast, responsive and beautiful websites, turning ideas into a real digital presence.</p>
+      <div class="cta">
+        <a class="btn main" href="#work" data-i18n="cta1">Explore My Work</a>
+        <a class="btn" href="#contact" data-i18n="cta2">Contact Me</a>
+      </div>
+    </div>
+    <div class="char"><img src="assets/hero-character.webp" alt="Mohamed Mahran, web developer with a laptop" width="900" height="1200"></div>
+  </div>
+</section>
+
+<!-- 2. SKILLS -->
+<section id="skills" class="sec alt">
+  <h2 data-i18n="sk_t">My Technical Skills</h2>
+  <p class="sub" data-i18n="sk_s">The tools and technologies I use every day to build professional websites.</p>
+  <div class="grid sg">
+    <!-- Edit the --w value (0-100%) to change a skill level -->
+    <article class="card sk rv"><span class="ic" dir="ltr">&lt;/&gt;</span><h3>HTML</h3><div class="bar"><i style="--w:99%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">{ }</span><h3>CSS</h3><div class="bar"><i style="--w:99%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">JS</span><h3>JavaScript</h3><div class="bar"><i style="--w:90%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">⇄</span><h3 data-i18n="sk_resp">Responsive Design</h3><div class="bar"><i style="--w:90%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">Git</span><h3>Git</h3><div class="bar"><i style="--w:90%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">GH</span><h3>GitHub</h3><div class="bar"><i style="--w:85%"></i></div></article>
+    <article class="card sk rv"><span class="ic" dir="ltr">UX</span><h3 data-i18n="sk_ux">UI/UX</h3><div class="bar"><i style="--w:85%"></i></div></article>
+  </div>
+</section>
+
+<!-- 3. WORK -->
+<section id="work" class="sec">
+  <h2 data-i18n="wk_t">Selected Work</h2>
+  <p class="sub" data-i18n="wk_s">A collection of projects I’ve built. Replace these placeholders with your real projects.</p>
+  <div class="grid wg">
+    <!-- Add your screenshot at assets/project-1.jpg (etc.), the placeholder disappears automatically. -->
+    <article class="card work rv">
+      <div class="shot"><span class="ph">assets/project-1.jpg</span><img src="STORE.png" alt="" onerror="this.remove()">
+        <div class="ov"><a href="https://almaredalahmr.vercel.app/" target="_blank" rel="noopener" data-i18n="demo">Live Demo</a></div></div>
+      <div class="info"><h3 data-i18n="p1n">Project One</h3><p data-i18n="p1d">Short description: what problem it solves and what your role was.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+    </article>
+    <article class="card work rv">
+      <div class="shot"><span class="ph">assets/project-2.jpg</span><img src="MENU3.png" alt="" onerror="this.remove()">
+        <div class="ov"><a href="https://private-burger.vercel.app/" target="_blank" rel="noopener" data-i18n="demo">Live Demo</a></div></div>
+      <div class="info"><h3 data-i18n="p2n">Project Two</h3><p data-i18n="p2d">Short description: what problem it solves and what your role was.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div></div>
+    </article>
+    <article class="card work rv">
+      <div class="shot"><span class="ph">assets/project-3.jpg</span><img src="PRO2.png" alt="" onerror="this.remove()">
+        <div class="ov"><a href="#" target="_blank" rel="noopener" data-i18n="demo">Live Demo</a></div></div>
+      <div class="info"><h3 data-i18n="p3n">Project Three</h3><p data-i18n="p3d">Short description: what problem it solves and what your role was.</p>
+        <div class="tags"><span>JavaScript</span><span>Git</span><span>UI/UX</span></div></div>
+    </article>
+  </div>
+</section>
+
+<!-- 4. ABOUT -->
+<section id="about" class="sec alt">
+  <div class="about">
+    <div class="pf rv"><img src="assets/hero-character.webp" alt="Mohamed Mahran" loading="lazy"></div>
+    <div class="rv">
+      <h2 data-i18n="ab_t">About Me</h2>
+      <p class="role">Mohamed Mahran · <span data-i18n="ab_role">Web Developer</span></p>
+      <p data-i18n="ab_p1">I’m Mohamed Mahran, a web developer passionate about technology and building digital products. I love turning a simple idea into a website that is fast and leaves a strong impression.</p>
+      <p data-i18n="ab_p2">I believe a great website combines smart design with clean code. I start by understanding the goal, then build a creative solution that puts the user first.</p>
+      <div class="hl"><span data-i18n="hl1">Clean code</span><span data-i18n="hl2">Responsive design</span><span data-i18n="hl3">Creative thinking</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CONTACT -->
+<section id="contact" class="sec">
+  <div class="ct">
+    <div class="rv">
+      <h2 data-i18n="ct_t">Let’s build something great together.</h2>
+      <p class="sub" data-i18n="ct_p">Have an idea or a project in mind? Send me a message and I’ll get back to you soon.</p>
+    </div>
+    <div class="links rv">
+      <!-- Edit: phone number (country code, no +), email, and social URLs -->
+      <a class="lk wa" href="https://wa.me/201205408478" target="_blank" rel="noopener"><span class="ic" dir="ltr">WA</span><span><b data-i18n="ct_wa">WhatsApp</b><small data-i18n="ct_wa_s">Fastest way to reach me</small></span></a>
+      <div class="soc"><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </div>
+  <p class="foot">© 2026 Mohamed Mahran</p>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+(function () {
+  var d = document, h = d.documentElement;
+  var T = {
+    en: {
+      nav_home: 'Home', nav_skills: 'Skills', nav_work: 'Work', nav_about: 'About', nav_contact: 'Contact',
+      hi: 'Hi, I’m Mohamed Mahran',
+      h1: 'I build digital experiences that make businesses grow.',
+      intro: 'A web developer who designs and builds fast, responsive and beautiful websites, turning ideas into a real digital presence.',
+      cta1: 'Explore My Work', cta2: 'Contact Me',
+      sk_t: 'My Technical Skills', sk_s: 'The tools and technologies I use every day to build professional websites.',
+      sk_resp: 'Responsive Design', sk_ux: 'UI/UX',
+      wk_t: 'Selected Work', wk_s: 'A collection of projects I’ve built. ',
+      p1n: 'Sportswear Store', p2n: 'A Resturant menu', p3n: 'A professional company profile',
+      p1d: 'A specialized sportswear store offering a wide range of trendy T-shirts, tracksuits, shorts, and sports shoes, combining high quality, comfort, and modern designs to suit every style.',
+      p2d: 'A restaurant menu featuring a wide variety of delicious food and beverages, displaying dishes and prices in an organized and user-friendly way, helping customers explore available options and choose their favorite meals.',
+      p3d: 'A professional company profile website showcasing the company s overview, services, and key projects, featuring a modern and well-organized design that reflects its brand identity, strengthens its online presence, and builds trust with potential clients.',
+      demo: 'Live Demo',
+      ab_t: 'About Me', ab_role: 'Web Developer',
+      ab_p1: 'I’m Mohamed Mahran, a web developer passionate about technology and building digital products. I love turning a simple idea into a website that is fast and leaves a strong impression.',
+      ab_p2: 'I believe a great website combines smart design with clean code. I start by understanding the goal, then build a creative solution that puts the user first.',
+      hl1: 'Clean code', hl2: 'Responsive design', hl3: 'Creative thinking',
+      ct_t: 'Let’s build something great together.',
+      ct_p: 'Have an idea or a project in mind? Send me a message and I’ll get back to you soon.',
+      ct_wa: 'WhatsApp', ct_wa_s: 'Fastest way to reach me', ct_mail: 'Email'
+    },
+    ar: {
+      nav_home: 'الرئيسية', nav_skills: 'المهارات', nav_work: 'الأعمال', nav_about: 'من أنا', nav_contact: 'تواصل',
+      hi: 'أهلاً، أنا محمد مهران',
+      h1: 'أبني تجارب رقمية تجعل أعمالك تنمو.',
+      intro: 'مطوّر ويب أصمّم وأبني مواقع سريعة ومتجاوبة وجذابة، وأحوّل أفكارك إلى حضور رقمي حقيقي.',
+      cta1: 'استكشف أعمالي', cta2: 'تواصل معي',
+      sk_t: 'مهاراتي التقنية', sk_s: 'الأدوات والتقنيات التي أستخدمها كل يوم لبناء مواقع احترافية.',
+      sk_resp: 'التصميم المتجاوب', sk_ux: 'تصميم الواجهات والتجربة',
+      wk_t: 'أعمالي', wk_s: 'مجموعة من المشاريع التي نفّذتها.',
+      p1n: 'محل ملابس رياضية', p2n: 'منيو مطعم', p3n: 'صفحة بروفايل',
+      p1d: 'متجر متخصص في بيع الملابس الرياضية العصرية، يوفر تشكيلة متنوعة من التيشيرتات والتراكات والشورتات والأحذية الرياضية، بجودة عالية وتصميمات تناسب جميع الأذواق.',
+      p2d: 'منيو مطعم يقدم مجموعة متنوعة من أشهى المأكولات والمشروبات، مع عرض الأصناف والأسعار بطريقة منظمة وسهلة، لمساعدة العملاء على استكشاف الخيارات المتاحة واختيار وجباتهم المفضلة.',
+      p3d: 'صفحة بروفايل احترافية للشركة تعرض نبذة تعريفية عن نشاطها وخدماتها وأبرز أعمالها، مع تصميم عصري ومنظم يعكس هوية الشركة ويعزز حضورها الرقمي ويساعد على بناء الثقة مع العملاء.',
+      demo: 'معاينة مباشرة',
+      ab_t: 'من أنا', ab_role: 'مطوّر ويب',
+      ab_p1: 'أنا محمد مهران، مطوّر ويب شغوف بالتكنولوجيا وبناء المنتجات الرقمية. أحب تحويل الفكرة البسيطة إلى موقع سريع يترك انطباعاً قوياً.',
+      ab_p2: 'أؤمن أن الموقع المميز يجمع بين التصميم الذكي والكود النظيف. أبدأ بفهم هدفك ثم أبني حلاً إبداعياً يضع المستخدم أولاً.',
+      hl1: 'كود نظيف', hl2: 'تصميم متجاوب', hl3: 'تفكير إبداعي',
+      ct_t: 'لنبنِ شيئاً رائعاً معاً.',
+      ct_p: 'عندك فكرة أو مشروع؟ راسلني وسأردّ عليك في أقرب وقت.',
+      ct_wa: 'واتساب', ct_wa_s: 'أسرع طريقة للتواصل معي', ct_mail: 'البريد الإلكتروني'
+    }
+  };
+
+  function setLang(l) {
+    h.lang = l; h.dir = l === 'ar' ? 'rtl' : 'ltr';
+    d.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var v = T[l][el.getAttribute('data-i18n')];
+      if (v) el.textContent = v;
+    });
+    d.getElementById('lang').textContent = l === 'ar' ? 'EN' : 'عربي';
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  var saved = 'en';
+  try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+  setLang(saved === 'ar' ? 'ar' : 'en');
+  d.getElementById('lang').addEventListener('click', function () { setLang(h.lang === 'ar' ? 'en' : 'ar'); });
+
+  // Light / dark mode
+  var tb = d.getElementById('theme');
+  function setTheme(t) {
+    h.setAttribute('data-theme', t);
+    tb.setAttribute('aria-pressed', t === 'light');
+    try { localStorage.setItem('theme', t); } catch (e) {}
+  }
+  tb.setAttribute('aria-pressed', h.getAttribute('data-theme') === 'light');
+  tb.addEventListener('click', function () { setTheme(h.getAttribute('data-theme') === 'light' ? 'dark' : 'light'); });
+
+  // Header, hamburger
+  var nav = d.querySelector('.nav'), burger = d.getElementById('burger');
+  function toggle(open) {
+    nav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    d.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', function () { toggle(!nav.classList.contains('open')); });
+  d.querySelectorAll('#menu a').forEach(function (a) { a.addEventListener('click', function () { toggle(false); }); });
+  d.addEventListener('keydown', function (e) { if (e.key === 'Escape') toggle(false); });
+  addEventListener('scroll', function () { nav.classList.toggle('sc', scrollY > 20); }, { passive: true });
+  addEventListener('resize', function () { if (innerWidth > 860) toggle(false); });
+
+  if (!('IntersectionObserver' in window)) { d.querySelectorAll('.rv').forEach(function (e) { e.classList.add('in'); }); return; }
+
+  // Active link on scroll
+  var links = {};
+  d.querySelectorAll('#menu a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var spy = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      Object.keys(links).forEach(function (k) { links[k].classList.toggle('on', k === e.target.id); });
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  d.querySelectorAll('main section').forEach(function (s) { spy.observe(s); });
+
+  // Reveal (skill bars fill when their card appears)
+  var rv = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); } });
+  }, { threshold: .15 });
+  d.querySelectorAll('.rv').forEach(function (el, i) { el.style.setProperty('--d', (i % 4) * .08 + 's'); rv.observe(el); });
+
+  // Cursor glow on cards
+  d.querySelectorAll('.card').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+})();
+
+:root{--navy:#0a1128;--black:#05070f;--ink:#fff;--mute:#aab4d4;--line:rgba(255,255,255,.12);--o:#ff6a1a;--o2:#ff9a52;--g1:rgba(255,255,255,.06);--g2:rgba(255,255,255,.015);--gl:rgba(255,255,255,.04);--navbg:rgba(5,7,15,.92);--menubg:rgba(5,7,15,.97);--hglow:#15245a;--shot:linear-gradient(135deg,#16245a,#0a1128 60%,#2a1405);--pf:radial-gradient(circle at 50% 25%,#1d2f66,#0a1128);--ovbg:rgba(5,7,15,.92);--track:rgba(255,255,255,.1);color-scheme:dark}
+:root[data-theme=light]{--navy:#e8ecf8;--black:#f7f8fc;--ink:#0d1430;--mute:#4a5578;--line:rgba(13,20,48,.15);--o2:#d4500a;--g1:rgba(255,255,255,.92);--g2:rgba(255,255,255,.6);--gl:rgba(13,20,48,.05);--navbg:rgba(247,248,252,.94);--menubg:rgba(247,248,252,.98);--hglow:#ffd9c2;--shot:linear-gradient(135deg,#dfe6fb,#f3f5fd 60%,#ffe3d1);--pf:radial-gradient(circle at 50% 25%,#ffe1cf,#e8ecf8);--ovbg:rgba(247,248,252,.94);--track:rgba(13,20,48,.12);color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--black);color:var(--ink);font:400 17px/1.7 Sora,Cairo,system-ui,sans-serif;overflow-x:hidden}
+html[lang=ar] body{font-family:Cairo,Sora,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--o2);outline-offset:3px}
+
+/* Header */
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:12px;padding:14px clamp(18px,5vw,60px);transition:background .3s}
+.nav.sc{background:var(--navbg);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:22px;letter-spacing:.02em;margin-inline-end:auto;position:relative;z-index:2}
+.logo b{color:var(--o)}
+#menu{display:flex;gap:4px}
+#menu a{padding:8px 16px;border-radius:99px;color:var(--mute);transition:color .25s,background .25s}
+#menu a:hover{color:var(--ink);background:var(--gl)}
+#menu a.on{color:var(--o2);background:rgba(255,106,26,.15)}
+.lang,.burger{position:relative;z-index:2;background:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;cursor:pointer;font:600 14px inherit;font-family:inherit;transition:border-color .25s}
+.lang{padding:0 16px;height:44px}
+.theme{width:44px;padding:0;display:grid;place-items:center}
+.theme svg{display:block}
+.i-moon{display:none}
+[data-theme=light] .i-sun{display:none}
+[data-theme=light] .i-moon{display:block}
+body{transition:background .3s,color .3s}
+.lang:hover,.burger:hover{border-color:var(--o)}
+.burger{display:none;width:44px;height:44px;place-content:center;gap:5px}
+.burger i{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
+.nav.open .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.open .burger i:nth-child(2){opacity:0}
+.nav.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Home */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:110px clamp(18px,5vw,60px) 60px;overflow:hidden;background:radial-gradient(70% 60% at 75% 0,var(--hglow),transparent 70%),var(--navy)}
+.hero-in{width:100%;max-width:1200px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hi{color:var(--o2);font-weight:600;margin-bottom:12px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-bottom:20px}
+html[lang=ar] .hero h1{letter-spacing:0;line-height:1.3}
+.lead{color:var(--mute);max-width:34em;margin-bottom:32px;font-size:19px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;padding:14px 28px;border-radius:99px;border:1.5px solid var(--line);background:var(--gl);font-weight:600;transition:transform .25s,border-color .25s}
+.btn:hover{transform:translateY(-3px);border-color:var(--o)}
+.btn.main{background:linear-gradient(135deg,var(--o),#ff8f3d);border-color:transparent;color:#150a00;box-shadow:0 12px 32px -10px rgba(255,106,26,.8)}
+.char{position:relative;isolation:isolate;justify-self:center;width:min(100%,420px)}
+.char img{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55));animation:float 5s ease-in-out infinite}
+.copy{position:relative;z-index:2}.char::before{content:"";pointer-events:none;position:absolute;z-index:-1;left:-40%;width:180%;top:-70%;height:175%;background:linear-gradient(rgba(255,138,50,.9),transparent 85%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);filter:blur(26px);opacity:.5;animation:pulse 6s ease-in-out infinite}
+.char::after{content:"";pointer-events:none;position:absolute;z-index:-1;left:-25%;right:-25%;bottom:-6%;height:22%;background:radial-gradient(ellipse,rgba(255,106,26,.85),transparent 65%);filter:blur(10px)}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes pulse{50%{opacity:.7}}
+
+/* Sections */
+.sec{padding:110px max(clamp(18px,5vw,60px),calc((100% - 1200px)/2))}
+.alt{background:var(--navy)}
+.sec h2{font-size:clamp(32px,4.6vw,56px);line-height:1.12;font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+html[lang=ar] .sec h2{letter-spacing:0;line-height:1.3}
+.sec h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--o);margin-top:16px}
+.sub{color:var(--mute);max-width:36em;margin:18px 0 44px}
+.grid{display:grid;gap:22px}
+.sg{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.wg{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{position:relative;border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,var(--g1),var(--g2));overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s}
+.card::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(240px circle at var(--mx,50%) var(--my,0),rgba(255,106,26,.22),transparent 60%);opacity:0;transition:opacity .3s}
+.card:hover{transform:translateY(-8px);border-color:rgba(255,106,26,.6);box-shadow:0 26px 50px -26px rgba(255,106,26,.55)}
+.card:hover::before{opacity:1}
+.card>*{position:relative}
+
+/* Skills */
+.sk{padding:26px}
+.ic{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;margin-bottom:18px;font:800 17px Sora,monospace;color:var(--o);background:rgba(255,106,26,.12);border:1px solid rgba(255,106,26,.3);transition:transform .4s}
+.sk:hover .ic{transform:rotate(-8deg) scale(1.12)}
+.sk h3{font-size:19px;margin-bottom:16px}
+.bar{height:6px;border-radius:6px;background:var(--track)}
+.bar i{display:block;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--o),var(--o2));transition:width 1.3s cubic-bezier(.2,.8,.2,1) .2s}
+.in .bar i,html:not(.js) .bar i{width:var(--w)}
+
+/* Work */
+.shot{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--shot)}
+.shot .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font:500 14px monospace;border-bottom:1px dashed var(--line)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.work:hover .shot img{transform:scale(1.1)}
+.ov{position:absolute;inset:auto 0 0;display:flex;gap:10px;justify-content:center;padding:18px;background:linear-gradient(transparent,var(--ovbg));transform:translateY(100%);transition:transform .4s}
+.work:hover .ov,.work:focus-within .ov{transform:none}
+.ov a{padding:9px 18px;border-radius:99px;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--gl);transition:background .25s,color .25s}
+.ov a:first-child{background:var(--o);border-color:var(--o);color:#150a00}
+.ov a:hover{background:var(--ink);color:var(--black)}
+.info{padding:22px 24px 26px}
+.info h3{font-size:22px;margin-bottom:8px}
+.info p{color:var(--mute);font-size:15.5px;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:12.5px;padding:4px 12px;border-radius:99px;border:1px solid rgba(255,106,26,.35);color:var(--o2)}
+
+/* About */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.pf{position:relative;aspect-ratio:4/5;border-radius:30px;overflow:hidden;background:var(--pf);border:1px solid var(--line);box-shadow:0 34px 60px -32px rgba(255,106,26,.55)}
+.pf::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(transparent,rgba(255,106,26,.28));pointer-events:none}
+.pf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;z-index:1}
+.role{color:var(--o2);font-weight:600;margin:18px 0 20px}
+.about p{color:var(--mute);margin-bottom:16px}
+.about .role{margin-bottom:20px}
+.hl{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hl span{padding:9px 18px;border-radius:99px;border:1px solid rgba(255,106,26,.4);background:rgba(255,106,26,.08);font-size:15px}
+
+/* Contact */
+#contact{background:radial-gradient(60% 80% at 85% 100%,rgba(255,106,26,.28),transparent 70%),var(--black)}
+.ct{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.ct h2{font-size:clamp(36px,6vw,78px)}
+.links{display:grid;gap:14px}
+.lk{display:flex;align-items:center;gap:16px;padding:16px 22px;border-radius:20px;border:1px solid var(--line);background:var(--gl);transition:transform .3s,border-color .3s}
+.lk:hover{transform:translateX(6px);border-color:var(--o)}
+[dir=rtl] .lk:hover{transform:translateX(-6px)}
+.lk .ic{margin:0;width:48px;height:48px;font-size:15px;flex:none}
+.lk b{display:block;font-size:18px}
+.lk small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4}
+.lk.wa{background:linear-gradient(135deg,var(--o),#ff8f3d);border:0;color:#150a00;box-shadow:0 14px 34px -12px rgba(255,106,26,.8)}
+.lk.wa .ic{background:rgba(0,0,0,.14);border-color:rgba(0,0,0,.2);color:#150a00}
+.lk.wa small{color:#4a2300}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.soc a{padding:10px 20px;border-radius:99px;border:1px solid var(--line);transition:border-color .25s,color .25s}
+.soc a:hover{border-color:var(--o);color:var(--o2)}
+.foot{margin-top:80px;padding-top:22px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+
+/* Reveal */
+.js .rv{opacity:0}
+.js .rv.in{opacity:1;animation:up .8s backwards;animation-delay:var(--d,0s)}
+@keyframes up{from{opacity:0;transform:translateY(34px)}}
+
+/* Mobile */
+@media(max-width:860px){
+  .burger{display:grid}
+  #menu{position:fixed;inset:0;z-index:1;flex-direction:column;justify-content:center;align-items:center;gap:10px;background:var(--menubg);opacity:0;visibility:hidden;transform:scale(1.05);transition:opacity .35s,transform .35s,visibility .35s}
+  #menu a{font-size:28px;padding:10px 28px}
+  .nav.open #menu{opacity:1;visibility:visible;transform:none}
+  .hero-in,.about,.ct{grid-template-columns:1fr}
+  .hero{padding-top:96px}
+  .char{width:min(78%,320px)}
+  .about{gap:40px}
+  .pf{max-width:340px;width:100%;margin-inline:auto}
+  .sec{padding-block:80px}
+  .wg{grid-template-columns:1fr}
+  .ov{transform:none;position:static;background:var(--gl)}
+  .shot{display:flex;flex-direction:column;aspect-ratio:auto}
+  .shot .ph,.shot img{position:relative;aspect-ratio:16/10;height:auto}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1}}
